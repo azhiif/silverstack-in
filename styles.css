@@ -376,61 +376,11 @@
     mask-image: radial-gradient(ellipse 84% 78% at 50% 50%, #000 56%, transparent 98%);
   }
 
-  /* Flagship Product Showcase */
-  .flagship {
+  /* Focus Bento Row */
+  .bento-row {
     display: grid;
-    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
-    overflow: hidden;
-    background: var(--bg-card);
-    border: 1px solid rgb(96 165 250 / 0.22);
-    border-radius: var(--radius-lg);
-    box-shadow: 0 30px 90px -45px rgb(37 99 235 / 0.45);
-    transition: border-color 0.25s ease;
-  }
-
-  .flagship:hover {
-    border-color: var(--line-blue);
-  }
-
-  .flagship-media {
-    position: relative;
-    min-block-size: 20rem;
-    overflow: hidden;
-    background: #060911;
-  }
-
-  .flagship-media img {
-    inline-size: 100%;
-    block-size: 100%;
-    object-fit: cover;
-    transition: scale 0.6s cubic-bezier(0.22, 1, 0.36, 1);
-  }
-
-  .flagship:hover .flagship-media img {
-    scale: 1.03;
-  }
-
-  .flagship-body {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding: clamp(1.85rem, 4vw, 2.75rem);
-    background:
-      radial-gradient(circle at 100% 0%, rgb(59 130 246 / 0.14), transparent 60%),
-      var(--bg-card);
-  }
-
-  .flagship-meta {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.75rem;
-    margin-block-end: 1.5rem;
-  }
-
-  .meta-label {
-    font-size: 0.8rem;
-    color: var(--text-dim);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    gap: 1.25rem;
   }
 
   .status-pill {
@@ -446,12 +396,6 @@
     inline-size: fit-content;
   }
 
-  .status-live {
-    color: var(--emerald);
-    background: rgb(52 211 153 / 0.1);
-    border-color: rgb(52 211 153 / 0.28);
-  }
-
   .status-dev {
     color: var(--blue-bright);
     background: rgb(59 130 246 / 0.12);
@@ -463,38 +407,6 @@
     block-size: 0.4rem;
     border-radius: 50%;
     background: currentColor;
-  }
-
-  .product-brand {
-    margin-block-end: 1rem;
-  }
-
-  .product-brand img {
-    inline-size: auto;
-    block-size: 2.35rem;
-    object-fit: contain;
-  }
-
-  .flagship-text {
-    font-size: 0.96rem;
-    color: var(--text-muted);
-    max-inline-size: 42ch;
-  }
-
-  .cap-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.45rem;
-    margin-block: 1.4rem 1.85rem;
-  }
-
-  .cap-list li {
-    padding: 0.28rem 0.72rem;
-    font-size: 0.78rem;
-    color: #dbe4f2;
-    background: rgb(255 255 255 / 0.045);
-    border: 1px solid rgb(255 255 255 / 0.09);
-    border-radius: var(--radius-pill);
   }
 
   .arrow-link {
@@ -511,14 +423,6 @@
   .arrow-link:hover {
     color: #bfdbfe;
     gap: 0.7rem;
-  }
-
-  /* Secondary Bento Row */
-  .bento-row {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
-    gap: 1.25rem;
-    margin-block-start: 1.25rem;
   }
 
   .orbit-card {
@@ -750,15 +654,9 @@
 
 @layer utilities {
   @media (max-width: 58rem) {
-    .flagship,
     .bento-row,
     .company-shell {
       grid-template-columns: 1fr;
-    }
-
-    .flagship-media {
-      aspect-ratio: 16 / 9;
-      min-block-size: auto;
     }
   }
 
